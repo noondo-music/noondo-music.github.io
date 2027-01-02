@@ -61,6 +61,7 @@ header p{font-size:clamp(18px,2.2vw,25px);font-weight:600;line-height:1.35;margi
 .book{background:linear-gradient(90deg,#0a0a0af0 30%,#0a0a0a66),url(img/espalda.jpg) 50% 30%/cover}
 .book .m{font-size:clamp(21px,4.4vw,46px);font-weight:800;text-decoration-color:var(--red);text-underline-offset:.18em;overflow-wrap:anywhere}
 footer{padding:26px max(5vw,16px);color:var(--dim);font-size:15px;border-top:1px solid var(--line)}
+.nx li{grid-template-columns:clamp(96px,15vw,200px) minmax(0,1fr) auto;align-items:center}.nx b{white-space:nowrap}.nx .btn{margin:0}
 @media(max-width:900px){nav .up{display:none}.mid{display:flex}.vin,.pl{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.lab img{width:60%}header{background:linear-gradient(#0a0a0a00 48%,#0a0a0ad9 80%,#0a0a0a),url(img/bongo.jpg) 54% 0/cover}.two,.lab,.cols{grid-template-columns:minmax(0,1fr)}.vid{grid-template-columns:repeat(2,minmax(0,1fr))}.ph{grid-template-columns:1fr 1fr}.ph img:first-child{grid-column:1/3;height:105vw}}
 @media(max-width:560px){nav>a{display:none}nav div{width:100%;justify-content:space-between}header{min-height:min(760px,88vh)}.vid{gap:22px 14px}.vid a{font-size:15px}.vin>div{grid-template-columns:minmax(0,1fr)}}
@@ -72,6 +73,8 @@ footer{padding:26px max(5vw,16px);color:var(--dim);font-size:15px;border-top:1px
 <nav aria-label="Main"><a href="#top">Noon Do</a><div class="soc up"><a href="https://www.instagram.com/noondomusic/" aria-label="Instagram" title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a><a href="https://www.tiktok.com/@noondomusic" aria-label="TikTok" title="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a><a href="https://www.youtube.com/@noondomusic" aria-label="YouTube" title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a><a href="https://open.spotify.com/artist/2sid98Cq72a04BZcpIMRuu" aria-label="Spotify" title="Spotify"><svg aria-hidden="true"><use href="#i-spotify"/></svg></a><a href="https://music.apple.com/us/artist/noon-do/1386225110" aria-label="Apple Music" title="Apple Music"><svg aria-hidden="true"><use href="#i-applemusic"/></svg></a><a href="https://soundcloud.com/noondomusic" aria-label="SoundCloud" title="SoundCloud"><svg aria-hidden="true"><use href="#i-soundcloud"/></svg></a><a href="https://noondomusic.bandcamp.com" aria-label="Bandcamp" title="Bandcamp"><svg aria-hidden="true"><use href="#i-bandcamp"/></svg></a></div><div><a href="#story">Story</a><a href="#years">Shows</a><a href="#watch">Watch</a><a href="#listen">Listen</a><a href="#booking">Booking</a></div></nav>
 <header id="top"><div class="in" style="width:100%"><div class="soc mid"><a href="https://www.instagram.com/noondomusic/" aria-label="Instagram" title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a><a href="https://www.tiktok.com/@noondomusic" aria-label="TikTok" title="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a><a href="https://www.youtube.com/@noondomusic" aria-label="YouTube" title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a><a href="https://open.spotify.com/artist/2sid98Cq72a04BZcpIMRuu" aria-label="Spotify" title="Spotify"><svg aria-hidden="true"><use href="#i-spotify"/></svg></a><a href="https://music.apple.com/us/artist/noon-do/1386225110" aria-label="Apple Music" title="Apple Music"><svg aria-hidden="true"><use href="#i-applemusic"/></svg></a><a href="https://soundcloud.com/noondomusic" aria-label="SoundCloud" title="SoundCloud"><svg aria-hidden="true"><use href="#i-soundcloud"/></svg></a><a href="https://noondomusic.bandcamp.com" aria-label="Bandcamp" title="Bandcamp"><svg aria-hidden="true"><use href="#i-bandcamp"/></svg></a></div><h1>Noon <i>Do</i></h1><p>DJ + live percussion<br>From Chile. Based in the Bay Area.</p><a class="btn" href="#watch">Watch a set</a><a class="btn o" href="#booking">Booking</a></div></header>
 
+<section class="band" id="next" hidden><div class="in"><h2>Next <i>shows</i></h2><ol class="tl nx" id="nx"></ol></div></section>
+
 <section class="band" id="story"><div class="in two"><div class="txt"><h2>Playing for more than <i>20 years</i></h2>
 <p class="big">Noon Do is Fernando Vives, a Chilean DJ, producer and percussionist.</p>
 <p>He grew up in a family of musicians, started drumming at age 4 and began DJing at 12. As half of the duo Vives &amp; Forero he played Ultra Buenos Aires, Lollapalooza Chile, Creamfields Chile and Mysteryland Chile. Later he was a resident at La Feria in Santiago. He studied at Icon Collective in Los Angeles.</p>
@@ -79,7 +82,7 @@ footer{padding:26px max(5vw,16px);color:var(--dim);font-size:15px;border-top:1px
 <p lang="es"><strong>En español.</strong> Noon Do es Fernando Vives, DJ, productor y percusionista chileno radicado en el área de la Bahía de San Francisco. Toca batería desde los 4 años, es DJ desde los 12 y lleva más de 20 años tocando.</p></div>
 <img src="img/retrato.jpg" alt="Noon Do holding a pair of bongos on his shoulder, black and white portrait"></div></section>
 
-<section class="band" style="background:#141212"><div class="in two"><img src="img/loa.jpg" alt="Noon Do playing a drum next to the DJ decks under blue light"><div class="txt"><h2>The <i>show</i></h2><p class="big">He plays house music and performs percussion on top of it, live, from the DJ booth.</p><p>Drums, synths and records in one set, with Latin rhythms and funk. He also plays straight DJ sets, digital or vinyl, from warm-up to closing.</p><p style="color:var(--dim);font-size:15px">Photo: Cerveza LOA, Santiago, November 2024</p></div></div></section>
+<section class="band" style="background:#141212"><div class="in two"><img src="img/loa.jpg" alt="Noon Do playing a drum next to the DJ decks under blue light"><div class="txt"><h2>The <i>show</i></h2><p class="big">He plays house music and performs percussion on top of it, live, from the DJ booth.</p><p>Bongos, synths and records in one set, with Latin rhythms and funk. He also plays straight DJ sets, digital or vinyl, from warm-up to closing.</p><p style="color:var(--dim);font-size:15px">Photo: Cerveza LOA, Santiago, November 2024</p></div></div></section>
 
 <section class="band" id="years"><div class="in"><h2>Year by <i>year</i></h2><ol class="tl" id="tl"></ol></div></section>
 <div class="crowd" role="img" aria-label="Noon Do mixing in front of a full dance floor at Lunática in Santiago, March 2023"></div>
@@ -100,7 +103,19 @@ footer{padding:26px max(5vw,16px);color:var(--dim);font-size:15px;border-top:1px
 
 <section class="band book" id="booking"><div class="in"><h2>Book<i>ing</i></h2><p><a class="m" href="mailto:noondomusic@gmail.com">noondomusic@gmail.com</a></p><p style="margin-top:16px">San Francisco Bay Area. Tech rider on request.</p></div></section>
 <footer><div class="in">Noon Do, 2027</div></footer>
+<script src="fechas.js"></script>
 <script>{
+const today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Los_Angeles'}),next=(window.SHOWS||[]).filter(s=>s.date>=today).sort((a,b)=>a.date<b.date?-1:1);
+if(next.length){
+const el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
+for(const s of next){const d=new Date(s.date+'T12:00:00Z'),li=el('li'),box=el('div');
+box.append(el('strong',s.venue),el('span',[s.city,d.toLocaleDateString('en-US',{weekday:'long',timeZone:'UTC'}),s.time].filter(Boolean).join(', ')));
+li.append(el('b',d.toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})),box);
+if(s.tickets){const a=el('a','Tickets','btn');a.href=s.tickets;li.append(a)}
+document.getElementById('nx').append(li)}
+document.getElementById('next').hidden=false;
+for(const a of document.querySelectorAll('nav a'))if(a.textContent==='Shows')a.href='#next';
+const ld=el('script');ld.type='application/ld+json';ld.textContent=JSON.stringify(next.map(s=>({'@context':'https://schema.org','@type':'MusicEvent',name:'Noon Do at '+s.venue,startDate:s.date,location:{'@type':'Place',name:s.venue,address:s.city},performer:{'@type':'Person',name:'Noon Do'},...(s.tickets&&{url:s.tickets})})));document.head.append(ld)}
 const $=(i,h)=>document.getElementById(i).innerHTML=h;
 $('tl',[
 ['2026','Lunática anniversary party, Santiago','Also Phonobar in San Francisco and a December tour in Chile'],
